@@ -1,0 +1,14 @@
+/Users/sujan/Desktop/C#/week4/ClassObjectMethods/bin/Debug/net10.0/ClassObjectMethods
+/Users/sujan/Desktop/C#/week4/ClassObjectMethods/bin/Debug/net10.0/ClassObjectMethods.deps.json
+/Users/sujan/Desktop/C#/week4/ClassObjectMethods/bin/Debug/net10.0/ClassObjectMethods.runtimeconfig.json
+/Users/sujan/Desktop/C#/week4/ClassObjectMethods/bin/Debug/net10.0/ClassObjectMethods.dll
+/Users/sujan/Desktop/C#/week4/ClassObjectMethods/bin/Debug/net10.0/ClassObjectMethods.pdb
+/Users/sujan/Desktop/C#/week4/ClassObjectMethods/obj/Debug/net10.0/ClassObjectMethods.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sujan/Desktop/C#/week4/ClassObjectMethods/obj/Debug/net10.0/ClassObjectMethods.AssemblyInfoInputs.cache
+/Users/sujan/Desktop/C#/week4/ClassObjectMethods/obj/Debug/net10.0/ClassObjectMethods.AssemblyInfo.cs
+/Users/sujan/Desktop/C#/week4/ClassObjectMethods/obj/Debug/net10.0/ClassObjectMethods.csproj.CoreCompileInputs.cache
+/Users/sujan/Desktop/C#/week4/ClassObjectMethods/obj/Debug/net10.0/ClassObjectMethods.dll
+/Users/sujan/Desktop/C#/week4/ClassObjectMethods/obj/Debug/net10.0/refint/ClassObjectMethods.dll
+/Users/sujan/Desktop/C#/week4/ClassObjectMethods/obj/Debug/net10.0/ClassObjectMethods.pdb
+/Users/sujan/Desktop/C#/week4/ClassObjectMethods/obj/Debug/net10.0/ClassObjectMethods.genruntimeconfig.cache
+/Users/sujan/Desktop/C#/week4/ClassObjectMethods/obj/Debug/net10.0/ref/ClassObjectMethods.dll
